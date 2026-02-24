@@ -27,11 +27,11 @@ CREATE TABLE tblStudent (
     
     ALTER TABLE tblStudent RENAME studentinfo;
     
-    UPDATE studentinfo SET age = 25 WHERE studentNumber = 202011535;
-    UPDATE studentinfo SET age = 25 WHERE studentNumber = 202012336;
-    UPDATE studentinfo SET age = 25 WHERE studentNumber = 202011818;
-    UPDATE studentinfo SET age = 25 WHERE studentNumber = 202014912;
-    UPDATE studentinfo SET age = 25 WHERE studentNumber = 202014165;
+    UPDATE studentinfo SET age = 26 WHERE studentNumber = 202011535;
+    UPDATE studentinfo SET age = 26 WHERE studentNumber = 202012336;
+    UPDATE studentinfo SET age = 26 WHERE studentNumber = 202011818;
+    UPDATE studentinfo SET age = 26 WHERE studentNumber = 202014912;
+    UPDATE studentinfo SET age = 26 WHERE studentNumber = 202014165;
     
     SELECT 
 			UPPER(firstName) AS firstName,
